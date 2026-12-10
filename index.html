@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Profession Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>⚖ LEGAL PROFESSION</h1>
+    <p class="subtitle">Test your knowledge of legal professions in Great Britain</p>
+
+    <div id="startScreen">
+        <h2>Welcome to the Quiz!</h2>
+        <p class="center">Enter your full name to start the test.</p>
+
+        <input type="text" id="playerName" placeholder="Enter your name...">
+        <button onclick="startQuiz()">START QUIZ</button>
+
+        <h2>🏆 Public Results</h2>
+        <div id="startLeaderboard"></div>
+    </div>
+
+    <div id="quizScreen" class="hidden">
+        <p id="currentPlayer"></p>
+        <p id="questionNumber"></p>
+
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="question" id="question"></div>
+        <div id="options"></div>
+
+        <div class="feedback" id="feedback"></div>
+
+        <button id="nextButton" onclick="nextQuestion()" disabled>
+            NEXT QUESTION
+        </button>
+
+        <p class="notice">Each correct answer gives 1 point.</p>
+    </div>
+
+    <div id="resultScreen" class="hidden">
+        <h2>🎉 TEST COMPLETED!</h2>
+
+        <div class="score" id="finalScore"></div>
+        <p id="resultMessage" class="center"></p>
+
+        <h2>🏆 PUBLIC LEADERBOARD</h2>
+        <p class="notice">All participants can see everyone's results.</p>
+
+        <div id="resultLeaderboard"></div>
+
+        <button onclick="nextPlayer()">NEXT PARTICIPANT</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
